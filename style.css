@@ -34,17 +34,20 @@ ul {
     display: flex;
     gap: 20px;
     font-size: 18px;
+    color: #E5E7EB;
 
 }
 
-button {
+.button1 {
     max-width: fit-content;
     background-color: #3882F6;
     color: white;
-    padding: 4px 20px 4px 20px;
+    padding: 8px 30px;
     border: none;
-    border-radius:  4px;
+    border-radius:  8px;
     margin-top: 10px;
+    font-size: large;
+    font-weight: bold;
 }
 
 .hero_main {
@@ -119,4 +122,42 @@ button {
     padding-left: 650px;
     font-weight: bold;
     font-size: x-large;
+}
+
+.container_3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3882F6;
+    margin: 100px 350px;
+    padding: 50px;
+    border-radius: 8px;
+}
+
+.cta {
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.cta_top {
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.cta_bottom {
+    color: #E5E7EB;
+    margin-top: 5px;
+}
+
+.button2 {
+    max-width: fit-content;
+    background-color: #3882F6;
+    color: white;
+    padding: 8px 30px;
+    border: 2px solid white;
+    border-radius:  8px;
+    margin-top: 10px;
+    font-size: large;
+    font-weight: bold;
 }
