@@ -87,6 +87,11 @@ button {
 }
 
 .image {
-    border: 8px;
-    border-color: #3882F6;
+    border: 5px solid #3882F6;
+    border-radius: 25px;
+}
+
+.sub{
+    margin-top: 12px;
+    color: #9c9d9e;
 }
